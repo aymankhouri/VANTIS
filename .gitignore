@@ -1,0 +1,31 @@
+# Build output
+public/
+dist/
+build/
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Test output
+tests/output/
+test-results/
+playwright-report/
+.pytest_cache/
+
+# Local data and environment
+.env
+.env.*
+vantis-export-*.json
+vantis-backup-*.json
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
